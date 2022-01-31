@@ -32,6 +32,7 @@ gh i -s open -l bug,fix
 ```
 
 ## Execute commands
+To execute commands you must always pass the `-o` flag, to tell `gh-i` that you are piping to `stdout`
 ```
 # view the issue in the terminal instead
 gh i -u @me -o | xargs -n1 gh issue view
