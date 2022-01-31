@@ -30,3 +30,13 @@ gh i -s open -l bug,fix
 │  state:open + author:yourself + where:anywhere + labels:bug,fix  │
 ╰──────────────────────────────────────────────────────────────────╯
 ```
+
+## Execute commands
+```
+# view the issue in the terminal instead
+gh i -u @me -o | xargs -n1 gh issue view
+```
+```
+# fetch specifics of the ticket
+gh i -u @me -o | xargs -n1 -I {} echo {} | cut -d"/" -f4,5,7
+```
