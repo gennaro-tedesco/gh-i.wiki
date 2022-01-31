@@ -1,3 +1,32 @@
 Welcome to the `gh-i` wiki, and a fine day it is!
 
 <img alt="example_image" src="https://user-images.githubusercontent.com/15387611/151801136-c765eca3-c453-453a-ad6b-469ba2e2a454.png">
+
+## Installation
+```
+gh extension install gennaro-tedesco/gh-i
+```
+of course [gh cli](https://github.com/cli/cli) is a prerequisite.
+
+## Common queries
+```
+# all the issues you created anywhere
+ gh i
+╭────────────────────────────────────────────────╮
+│  state:any + author:yourself + where:anywhere  │
+╰────────────────────────────────────────────────╯
+```
+```
+# all the open issues across your repositories
+$ gh i -s open -u @me --me=false
+╭──────────────────────────────────────────────╮
+│  state:open + author:any + where:your repos  │
+╰──────────────────────────────────────────────╯
+```
+```
+# all the open bug fixes you are waiting for
+gh i -s open -l bug,fix
+╭──────────────────────────────────────────────────────────────────╮
+│  state:open + author:yourself + where:anywhere + labels:bug,fix  │
+╰──────────────────────────────────────────────────────────────────╯
+```
