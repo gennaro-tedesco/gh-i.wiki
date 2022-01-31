@@ -9,6 +9,9 @@ gh extension install gennaro-tedesco/gh-i
 of course [gh cli](https://github.com/cli/cli) is a prerequisite.
 
 ## Common queries
+
+![demo](https://user-images.githubusercontent.com/15387611/151810424-38095e48-84b7-4a75-8a2e-fa0fb47eaf6f.gif)
+
 ```
 # all the issues you created anywhere
  gh i
