@@ -40,3 +40,11 @@ gh i -u @me -o | xargs -n1 gh issue view
 # fetch specifics of the ticket
 gh i -u @me -o | xargs -n1 -I {} echo {} | cut -d"/" -f4,5,7
 ```
+```
+# add comment to ticket 
+gh i -u @me -o | xargs -n1 gh issue comment -b "adding comment"
+```
+```
+# close issue
+gh i -u @me -o | xargs -n1 gh issue close
+```
