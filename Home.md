@@ -27,7 +27,7 @@ $ gh i -s open -u @me --me=false
 ╰──────────────────────────────────────────────╯
 
 # set the alias
-gh set alias todo 'i -u @me --me=false -s open'
+gh alias set todo 'i -u @me --me=false -s open'
 gh todo
 ```
 ```
