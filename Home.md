@@ -25,6 +25,10 @@ $ gh i -s open -u @me --me=false
 ╭──────────────────────────────────────────────╮
 │  state:open + author:any + where:your repos  │
 ╰──────────────────────────────────────────────╯
+
+# set the alias
+gh set alias todo 'i -u @me --me=false -s open'
+gh todo
 ```
 ```
 # all the open bug fixes you are waiting for
